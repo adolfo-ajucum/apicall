@@ -118,4 +118,14 @@ public class Persona {
 
         return nombre.toString().trim();
     }
+
+    public String  getApellidoCompleto() {
+        StringBuilder apellido = new StringBuilder();
+        if (primerApellido != null) apellido.append(primerApellido);
+        if (segundoApellido != null && !segundoApellido.trim().isEmpty()) {
+            if (!apellido.isEmpty()) apellido.append(" ");
+            apellido.append(segundoApellido);
+        }
+        return apellido.toString().trim();
+    }
 }

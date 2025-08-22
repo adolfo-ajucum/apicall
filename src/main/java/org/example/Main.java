@@ -65,11 +65,11 @@ public class Main {
 
         try {
             BusquedaNombres busqueda = new BusquedaNombres();
-            busqueda.setPrimerNombre("JUAN");
-            busqueda.setSegundoNombre("PABLO");
-            busqueda.setPrimerApellido("GONZALEZ");
-            busqueda.setSegundoApellido("PEREZ");
-            busqueda.setFechaNacimiento(LocalDate.of(1990, 5, 15));
+            busqueda.setPrimerNombre("Mirna");
+            busqueda.setSegundoNombre("Luz");
+            busqueda.setPrimerApellido("Zhou");
+            busqueda.setSegundoApellido("Zhang");
+            busqueda.setFechaNacimiento(LocalDate.of(1965, 1, 28));
 
             System.out.println("Parámetros de búsqueda: " + busqueda);
 
@@ -90,11 +90,11 @@ public class Main {
         try {
             // Búsqueda con fecha
             System.out.println("Búsqueda con fecha de nacimiento:");
-            PersonaResponse response1 = service.buscarNombreApellido("MARIA", "LOPEZ", "01/01/1985");
+            PersonaResponse response1 = service.buscarNombreApellido("Bo", "Zhao", "24/01/1952");
             mostrarResultados(response1);
 
             System.out.println("\nBúsqueda con segundo nombre:");
-            PersonaResponse response2 = service.buscarSegundoNombre("CARLOS", "ANTONIO", "MARTINEZ");
+            PersonaResponse response2 = service.buscarSegundoNombre("Bo", "Bin", "Zhou");
             mostrarResultados(response2);
 
         } catch (MSPASApiException e) {
@@ -128,7 +128,7 @@ public class Main {
 
         sb.append("CUI: ").append(persona.getCui());
         sb.append(" | Nombre: ").append(persona.getNombreCompleto());
-        sb.append(" | Apellidos: ").append(persona.getPrimerApellido());
+        sb.append(" | Apellidos: ").append(persona.getApellidoCompleto());
         sb.append(" | Sexo: ").append(persona.getSexo());
         sb.append(" | Estado Civil: ").append(persona.getEstadoCivil());
         sb.append(" | Fecha Nac: ").append(persona.getFechaNacimiento());

@@ -108,11 +108,11 @@ public class Persona {
 
         if (primerNombre != null) nombre.append(primerNombre);
         if (segundoNombre != null && !segundoNombre.trim().isEmpty()) {
-            if (nombre.length() > 0) nombre.append(" ");
+            if (!nombre.isEmpty()) nombre.append(" ");
             nombre.append(segundoNombre);
         }
         if (tercerNombre != null && !tercerNombre.trim().isEmpty()) {
-            if (nombre.length() > 0) nombre.append(" ");
+            if (!nombre.isEmpty()) nombre.append(" ");
             nombre.append(tercerNombre);
         }
 

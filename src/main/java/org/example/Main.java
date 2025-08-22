@@ -4,17 +4,6 @@ import org.example.DTO.Persona;
 import org.example.DTO.PersonaResponse;
 import org.example.Exeption.MSPASApiException;
 
-import javax.net.ssl.*;
-import java.io.IOException;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
-import java.net.URI;
-import java.io.FileInputStream;
-import java.security.*;
-import java.security.cert.CertificateException;
-import java.security.cert.X509Certificate;
-import java.time.Duration;
 import java.time.LocalDate;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or

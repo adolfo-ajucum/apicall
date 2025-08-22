@@ -23,7 +23,6 @@ public class config {
 
     public static class Api {
         private static final boolean DEVELOPMENT_MODE = true; // Cambiar a false en producción
-        private static final String BASE_URL = "https://salud-digital.mspas.gob.gt:8085";
 
         protected final HttpClient httpClient;
         protected final String apiKey;

@@ -96,19 +96,19 @@ public class BusquedaNombres {
 
         if (primerNombre != null) sb.append(primerNombre);
         if (segundoNombre != null && !segundoNombre.trim().isEmpty()) {
-            if (sb.length() > 0) sb.append(" ");
+            if (!sb.isEmpty()) sb.append(" ");
             sb.append(segundoNombre);
         }
         if (primerApellido != null) {
-            if (sb.length() > 0) sb.append(" ");
+            if (!sb.isEmpty()) sb.append(" ");
             sb.append(primerApellido);
         }
         if (segundoApellido != null && !segundoApellido.trim().isEmpty()) {
-            if (sb.length() > 0) sb.append(" ");
+            if (!sb.isEmpty()) sb.append(" ");
             sb.append(segundoApellido);
         }
         if (fechaNacimiento != null) {
-            if (sb.length() > 0) sb.append(" ");
+            if (!sb.isEmpty()) sb.append(" ");
             sb.append("(").append(fechaNacimiento).append(")");
         }
 

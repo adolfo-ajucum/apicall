@@ -46,7 +46,7 @@ public class Main {
         System.out.println("📋 EJEMPLO 1: Búsqueda por CUI");
 
         try {
-            String cui = "1234567890101"; // CUI de ejemplo
+            String cui = "3264086221603"; // CUI de ejemplo
             System.out.println("Buscando CUI: " + cui);
 
             PersonaResponse response = service.buscarPorCUI(cui);
@@ -94,7 +94,7 @@ public class Main {
             mostrarResultados(response1);
 
             System.out.println("\nBúsqueda con segundo nombre:");
-            PersonaResponse response2 = service.buscarSegundoNombre("Bo", "Bin", "Zhou");
+            PersonaResponse response2 = service.buscarSegundoNombre("Mei", "Vela", "Mateo");
             mostrarResultados(response2);
 
         } catch (MSPASApiException e) {

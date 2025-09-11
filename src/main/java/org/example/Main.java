@@ -10,6 +10,7 @@ import java.time.LocalDate;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+        System.setProperty("jdk.tls.maxHandshakeMessageSize", "34052");
 
         // Habilitar debug si necesitas ver las respuestas JSON completas
         // System.setProperty("mspas.debug", "true");
